@@ -1,0 +1,105 @@
+
+h1 {
+    padding-top: 10px;
+    color: white;
+    text-align: center;
+    align-items: center;
+    margin-top: 50px;
+    cursor: pointer;
+    margin-top: 150px;
+}
+
+.all {
+    width: 700px;
+    border-radius: 20px;
+    padding-bottom: 20px;
+ 
+    margin-left: 25vw;
+    background-color: rgb(2, 3, 4);
+}
+p{
+    position: absolute;
+    bottom: 0;
+    right: 45%;
+}
+#todo {
+    padding: 10px;
+    width: 480px;
+    border-color: rgb(0, 0, 0);
+    border-radius: 10px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+    margin-left: 2pc;
+}
+#todo:hover{
+    border: 3px solid green;
+}
+#add-button {
+    padding: 11.5px;
+    width: 60px;
+    background-color: rgb(255, 251, 251);
+    color: rgb(0, 0, 0);
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 10px;
+}
+#add-button:hover{
+    background-color: rgb(63, 169, 63);
+}
+#update-button {
+    padding: 11.5px;
+    width: 80px;
+    background-color: rgb(249, 251, 249);
+    color: rgb(0, 0, 0);
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 10px;
+}
+#update-button:hover{
+    background-color: rgb(63, 169, 63);
+}
+#edit-button {
+    padding: 9.5px;
+    width: 60px;
+    background-color: rgb(243, 245, 243);
+    color: green;
+    font-weight: 700;
+    cursor: pointer;
+    position: absolute;
+    right: 90px;
+    border-radius: 10px;
+
+}
+#edit-button:hover{
+    background-color: rgb(63, 169, 63);
+}
+#delete-button {
+    padding: 9.5px;
+    width: 75px;
+    background-color: rgb(247, 240, 240);
+    color: rgb(3, 3, 3);
+    font-weight: 700;
+    cursor: pointer;
+    position: absolute;
+    right: 5px;
+    border-radius: 10px;
+}
+#delete-button:hover{
+    background-color:rgb(255, 0, 0);
+}
+
+li {
+    height: 30px;
+    width: 550px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 10px 10px;
+    border: 1px solid rgb(245, 243, 243);
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    margin-top: 10px;
+    
+}
